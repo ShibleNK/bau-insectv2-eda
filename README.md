@@ -7,16 +7,14 @@
 - Total images: ~10,000+  
 - Total classes: 20–23  
 
-## Confirmed Top 5 Most Frequent Classes (Your Version)
+##  Top 5 Most Frequent Classes
 | Rank | Class Name      | Approx. Total Images (train + test) |
 |------|-----------------|--------------------------------------|
-| 1    | **Mosquito**    | ~2,300+                              |
-| 2    | **Beetle**      | ~1,900+                              |
-| 3    | **Aphids**      | ~1,600+                              |
-| 4    | **Mites**       | ~1,200+                              |
-| 5    | **Armyworm**    | ~1,000+                              |
-
-Many remaining classes have <150 images → classic long-tail distribution typical in Bangladeshi field-collected datasets.
+| 1    | **Mosquito**    | ~295                              |
+| 2    | **Beetle**      | ~280                              |
+| 3    | **Aphids**      | ~250                              |
+| 4    | **Mites**       | ~240                              |
+| 5    | **Armyworm**    | ~220|
 
 ## What This Notebook Delivers
 - [x] Automatic DataFrame creation from train + test folders  
