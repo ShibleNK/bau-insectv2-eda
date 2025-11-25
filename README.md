@@ -4,8 +4,8 @@
 ## Dataset Used
 - Official source: https://data.mendeley.com/datasets/x2c6c8thdk/2  
 - Folder structure: `train/` + `test/`   
-- Total images: ~10,000+  
-- Total classes: 20–23  
+- Total images: ~2,000+
+- Total classes: 9 
 
 ##  Top 5 Most Frequent Classes
 | Rank | Class Name      | Approx. Total Images (train + test) |
